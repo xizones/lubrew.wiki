@@ -1,1 +1,1 @@
-b
+The simplest object in Lubrew is the `State` object. This is where you can create your Ui instances.
